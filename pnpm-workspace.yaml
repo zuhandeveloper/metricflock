@@ -6,9 +6,9 @@ packages:
 # workspace that uses one of these packages references it as "catalog:",
 # so versions can never drift apart across the monorepo.
 catalog:
-  "@types/node": ^26.6.6
-  better-auth: ^1.7.27
-  bullmq: ^6.7.8
+  "@types/node": ^26.6.11
+  better-auth: ^1.7.28
+  bullmq: ^6.7.10
   cross-env: ^10.1.0
   next: ^16.4.6
   tsx: ^4.23.15
