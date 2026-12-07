@@ -24,7 +24,7 @@
     "@metricflock/jobs": "workspace:*",
     "@metricflock/shared": "workspace:*",
     "google-auth-library": "11.3.4",
-    "googleapis": "^190.0.0"
+    "googleapis": "^191.0.0"
   },
   "devDependencies": {
     "@types/node": "catalog:",
