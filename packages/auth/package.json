@@ -15,7 +15,7 @@
     "@metricflock/db": "workspace:*",
     "@metricflock/shared": "workspace:*",
     "better-auth": "catalog:",
-    "nodemailer": "^10.6.1"
+    "nodemailer": "^10.6.3"
   },
   "devDependencies": {
     "@types/node": "catalog:",
