@@ -6,13 +6,13 @@ packages:
 # workspace that uses one of these packages references it as "catalog:",
 # so versions can never drift apart across the monorepo.
 catalog:
-  "@types/node": ^26.6.6
-  better-auth: ^1.7.27
-  bullmq: ^6.7.8
+  "@types/node": ^26.6.12
+  better-auth: ^1.7.30
+  bullmq: ^6.7.15
   cross-env: ^10.1.0
-  next: ^16.4.6
-  tsx: ^4.23.15
-  typescript: ^7.0.2
+  next: ^16.5.3
+  tsx: ^4.23.16
+  typescript: ^7.1.2
   zod: ^4.6.7
 
 allowBuilds:
