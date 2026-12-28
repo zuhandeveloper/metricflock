@@ -33,7 +33,7 @@
     "@types/node": "catalog:",
     "@types/pg": "^8.23.1",
     "cross-env": "catalog:",
-    "prisma": "^7.10.1",
+    "prisma": "^8.0.1",
     "tsx": "catalog:",
     "typescript": "catalog:"
   },
